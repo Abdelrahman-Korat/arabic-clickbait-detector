@@ -1,4 +1,5 @@
 # Arabic Clickbait Detector
+![Arabic Clickbait Detector Showcase](Arabic%20Clickbait%20Detector%20Poster.png)
 
 A machine learning project that classifies Arabic YouTube video titles as Clickbait or Normal.
 
