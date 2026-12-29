@@ -1,9 +1,8 @@
 # Arabic Clickbait Detector
-![Arabic Clickbait Detector Project Showcase](assetsposter.png)
 A machine learning project that classifies Arabic YouTube video titles as Clickbait or Normal.
 
 I built this project to explore how machine learning can be used to identify clickbait patterns in Arabic titles. The work covers the main steps of a typical ML project: collecting data, preparing labels, training and comparing models, evaluating the final model, and building a small web application to try it out.
-
+![Arabic Clickbait Detector Project Showcase](assetsposter.png)
 ## What the Project Does
 
 The user enters an Arabic title, and the application returns:
